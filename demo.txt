@@ -1,1 +1,1 @@
-Checking auto-deployment according to version sdfgh
+Checking auto-deployment according to version
